@@ -1,6 +1,9 @@
 # Automação de envio de e-mails com Python
-Projeto desenvolvido em Python utilizando PyAutoGUI para automatizar o processo de envio de e-mails pelo navegador.
-O objetivo é reduzir tarefas repetitivas simulando ações do usuário, como abrir o navegador, acessar o serviço de e-mail, preencher destinatário, assunto, corpo da mensagem e anexar arquivos. Além de aplicar conceitos de interação com interfaces gráficas, organização de projetos, versionamento com Git e gerenciamento de dependências.
+Projeto desenvolvido em Python utilizando `PyAutoGUI` para automatizar o processo de envio de e-mails pelo navegador.
+
+O objetivo é reduzir tarefas repetitivas simulando ações do usuário, como abrir o navegador, acessar o serviço de e-mail, preencher destinatário, assunto, corpo da mensagem e anexar arquivos.
+
+Durante o desenvolvimento também foram aplicados conceitos de automação de interface gráfica, organização de projetos, versionamento com Git e gerenciamento de dependências utilizando ambientes virtuais.
 
 ---
 
@@ -18,10 +21,14 @@ O objetivo é reduzir tarefas repetitivas simulando ações do usuário, como ab
 
 ## Tecnologias utilizadas 
 - Python
-- PyAutoGUI
-- Pyperclip
-- Time
-- OpenCV
+- `PyAutoGUI`
+- `Pyperclip`
+- `time`
+- `OpenCV`
+
+---
+
+## Ferramentas 
 - Git
 - GitHub
 - Visual Studio Code
@@ -30,7 +37,7 @@ O objetivo é reduzir tarefas repetitivas simulando ações do usuário, como ab
 
 ## Melhorias implementadas 
 Inicialmente o projeto utilizava coordenadas fixas da tela.
-Posteriormente foi refatorado para utilizar 'locateOnScreen()', tornando a automação mais flexível e menos dependente da posição do mouse.
+Posteriormente foi refatorado para utilizar `locateOnScreen()` toornando a automação mais flexível e menos dependente da posição do mouse.
 
 ---
 
@@ -51,6 +58,7 @@ AutomacaoEmail/
 ---
 
 ## Como executar 
+
 1. Clone este repositório 
 ``` bash
 git clone https://github.com/apauladev/automacao-email-python.git
@@ -80,6 +88,7 @@ python main.py
 ---
 
 ## Observações 
+
 O projeto utiliza automação de interface gráfica.
 É necessário:
 - possuir um navegador instalado;
@@ -90,6 +99,7 @@ O projeto utiliza automação de interface gráfica.
 ---
 
 ## Aprendizados
+
 Durante o desenvolvimento deste projeto foram praticados:
 - Automação de interface gráfica com Python;
 - Utilização do locateOnScreen() para localizar elementos na tela;
@@ -100,8 +110,10 @@ Durante o desenvolvimento deste projeto foram praticados:
 
 ---
 
-## Autora 
+## Autora
+ 
 **Ana Paula**
+
 Estudante de Ciência da Computação
 
 Interesses:
